@@ -19,6 +19,9 @@ jobs:
     timeout-minutes: 10
     
     steps:
+      - name: checkout (for pixel post-processing script)
+        uses: actions/checkout@v4
+
       # generates a snake game from a github user contributions graph
       - name: generate github-contribution-grid-snake.svg
         uses: Platane/snk/svg-only@v3
@@ -28,6 +31,10 @@ jobs:
             dist/github-contribution-grid-snake.svg?palette=github-dark&color_snake=#bd93f9
             dist/github-contribution-grid-snake-dracula.svg?color_snake=#ff79c6&color_dots=#282a36,#44475a,#6272a4,#bd93f9,#ff79c6
           
+      # pixel-art post-processing: square corners, crispEdges, monochrome snake
+      - name: pixelate snake svg
+        run: python3 scripts/pixelate_snake.py dist/github-contribution-grid-snake.svg dist/github-contribution-grid-snake-dracula.svg
+
       # push the content of <build_dir> to a branch
       - name: push github-contribution-grid-snake.svg to the output branch
         uses: crazy-max/ghaction-github-pages@v3.1.0
