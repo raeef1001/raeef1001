@@ -63,7 +63,7 @@ def button(name, label, icon, variant):
         else:
             icon_svg = (f'<g transform="translate({pad},{iy:.1f}) scale({isz/24:.4f})" fill="none" '
                         f'stroke="{c["fg"]}" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">{data}</g>')
-        svg = (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="{w}" height="{h}" '
+        svg = (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="{w/2:.1f}" height="{h/2:.1f}" '
                f'role="img" aria-label="{label}">'
                f'<rect x="0.5" y="0.5" width="{w-1}" height="{h-1}" rx="6" fill="{c["bg"]}" stroke="{c["border"]}"/>'
                f'{icon_svg}'
