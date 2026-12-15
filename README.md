@@ -40,62 +40,13 @@ Architecting TIKITOW and Astareo Learning with Next.js Server Components; Node.j
 
 ### Skills
 
-**Frontend**
-
-<table>
-<tr>
-<td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="15" height="15" alt="TypeScript"><br><sub><b>TypeScript</b></sub></td>
-<td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" width="15" height="15" alt="Next.js"><br><sub><b>Next.js</b></sub></td>
-<td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="15" height="15" alt="React"><br><sub><b>React</b></sub></td>
-<td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" width="15" height="15" alt="Tailwind CSS"><br><sub><b>Tailwind CSS</b></sub></td>
-<td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redux/redux-original.svg" width="15" height="15" alt="Redux"><br><sub><b>Redux</b></sub></td>
-</tr>
-</table>
-
-**Backend**
-
-<table>
-<tr>
-<td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" width="15" height="15" alt="Node.js"><br><sub><b>Node.js</b></sub></td>
-<td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" width="15" height="15" alt="Spring Boot"><br><sub><b>Spring Boot</b></sub></td>
-<td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="15" height="15" alt="Python"><br><sub><b>Python</b></sub></td>
-</tr>
-</table>
-
-**Databases**
-
-<table>
-<tr>
-<td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" width="15" height="15" alt="PostgreSQL"><br><sub><b>PostgreSQL</b></sub></td>
-<td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" width="15" height="15" alt="MongoDB"><br><sub><b>MongoDB</b></sub></td>
-<td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redis/redis-original.svg" width="15" height="15" alt="Redis"><br><sub><b>Redis</b></sub></td>
-<td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/prisma/prisma-original.svg" width="15" height="15" alt="Prisma"><br><sub><b>Prisma</b></sub></td>
-</tr>
-</table>
-
-**DevOps**
-
-<table>
-<tr>
-<td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" width="15" height="15" alt="Docker"><br><sub><b>Docker</b></sub></td>
-<td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kubernetes/kubernetes-plain.svg" width="15" height="15" alt="Kubernetes"><br><sub><b>Kubernetes</b></sub></td>
-<td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original.svg" width="15" height="15" alt="AWS"><br><sub><b>AWS</b></sub></td>
-<td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/prometheus/prometheus-original.svg" width="15" height="15" alt="Prometheus"><br><sub><b>Prometheus</b></sub></td>
-<td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/grafana/grafana-original.svg" width="15" height="15" alt="Grafana"><br><sub><b>Grafana</b></sub></td>
-</tr>
-</table>
-
-**AI & ML**
-
-<table>
-<tr>
-<td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg" width="15" height="15" alt="PyTorch"><br><sub><b>PyTorch</b></sub></td>
-<td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/scikitlearn/scikitlearn-original.svg" width="15" height="15" alt="Scikit-learn"><br><sub><b>Scikit-learn</b></sub></td>
-<td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tensorflow/tensorflow-original.svg" width="15" height="15" alt="TensorFlow"><br><sub><b>TensorFlow</b></sub></td>
-<td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/opencv/opencv-original.svg" width="15" height="15" alt="OpenCV"><br><sub><b>OpenCV</b></sub></td>
-<td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" width="15" height="15" alt="Pandas"><br><sub><b>Pandas</b></sub></td>
-</tr>
-</table>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/raeef1001/raeef1001/main/assets/skill-grid-dark.svg?v=borderless1">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/raeef1001/raeef1001/main/assets/skill-grid-light.svg?v=borderless1">
+    <img alt="Tech stack — icon and name cards by category" src="https://raw.githubusercontent.com/raeef1001/raeef1001/main/assets/skill-grid-light.svg?v=borderless1">
+  </picture>
+</p>
 
 **Core CS:** `Data Structures & Algorithms` `System Design` `Operating Systems` `Network Security`
 
