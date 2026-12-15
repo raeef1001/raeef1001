@@ -5,27 +5,27 @@
 Results-driven Full-Stack Developer and CSE student at IUT. Experienced in building high-performance web applications using the MERN stack and Next.js, with a strong focus on AI-driven automation, API architecture, and research-grade ML pipelines. Published researcher (ACL Findings) with hands-on experience in Large Language Models (LLMs) and multi-agent systems.
 
 <p>
-  <a href="https://mohammadrafy.me"><img src="https://img.shields.io/badge/Book%20an%20intro%20call-08090a?style=for-the-badge&logoColor=white" alt="Book an intro call"></a>
-  <a href="mailto:mohammadrafy1001@gmail.com"><img src="https://img.shields.io/badge/Send%20an%20email-e8e8e8?style=for-the-badge&logo=gmail&logoColor=08090a" alt="Send an email"></a>
+  <a href="https://mohammadrafy.me"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/raeef1001/raeef1001/main/assets/buttons/book-dark.svg?v=shadcn1"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/raeef1001/raeef1001/main/assets/buttons/book-light.svg?v=shadcn1"><img alt="Book an intro call" src="https://raw.githubusercontent.com/raeef1001/raeef1001/main/assets/buttons/book-light.svg?v=shadcn1"></picture></a>
+  <a href="mailto:mohammadrafy1001@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/raeef1001/raeef1001/main/assets/buttons/email-dark.svg?v=shadcn1"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/raeef1001/raeef1001/main/assets/buttons/email-light.svg?v=shadcn1"><img alt="Send an email" src="https://raw.githubusercontent.com/raeef1001/raeef1001/main/assets/buttons/email-light.svg?v=shadcn1"></picture></a>
 </p>
 
 **Here are my socials**
 
 <p>
-  <a href="https://github.com/raeef1001"><img src="https://img.shields.io/badge/GitHub-08090a?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
-  <a href="https://linkedin.com/in/rafy1001"><img src="https://img.shields.io/badge/LinkedIn-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="https://x.com/Aryian362"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"></a>
-  <a href="https://medium.com/@mohammadrafy1001"><img src="https://img.shields.io/badge/Medium-12100e?style=for-the-badge&logo=medium&logoColor=white" alt="Medium"></a>
-  <a href="https://mohammadrafy.me"><img src="https://img.shields.io/badge/Portfolio-08090a?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
+  <a href="https://github.com/raeef1001"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/raeef1001/raeef1001/main/assets/buttons/github-dark.svg?v=shadcn1"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/raeef1001/raeef1001/main/assets/buttons/github-light.svg?v=shadcn1"><img alt="GitHub" src="https://raw.githubusercontent.com/raeef1001/raeef1001/main/assets/buttons/github-light.svg?v=shadcn1"></picture></a>
+  <a href="https://linkedin.com/in/rafy1001"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/raeef1001/raeef1001/main/assets/buttons/linkedin-dark.svg?v=shadcn1"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/raeef1001/raeef1001/main/assets/buttons/linkedin-light.svg?v=shadcn1"><img alt="LinkedIn" src="https://raw.githubusercontent.com/raeef1001/raeef1001/main/assets/buttons/linkedin-light.svg?v=shadcn1"></picture></a>
+  <a href="https://x.com/Aryian362"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/raeef1001/raeef1001/main/assets/buttons/x-dark.svg?v=shadcn1"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/raeef1001/raeef1001/main/assets/buttons/x-light.svg?v=shadcn1"><img alt="X" src="https://raw.githubusercontent.com/raeef1001/raeef1001/main/assets/buttons/x-light.svg?v=shadcn1"></picture></a>
+  <a href="https://medium.com/@mohammadrafy1001"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/raeef1001/raeef1001/main/assets/buttons/medium-dark.svg?v=shadcn1"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/raeef1001/raeef1001/main/assets/buttons/medium-light.svg?v=shadcn1"><img alt="Medium" src="https://raw.githubusercontent.com/raeef1001/raeef1001/main/assets/buttons/medium-light.svg?v=shadcn1"></picture></a>
+  <a href="https://mohammadrafy.me"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/raeef1001/raeef1001/main/assets/buttons/portfolio-dark.svg?v=shadcn1"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/raeef1001/raeef1001/main/assets/buttons/portfolio-light.svg?v=shadcn1"><img alt="Portfolio" src="https://raw.githubusercontent.com/raeef1001/raeef1001/main/assets/buttons/portfolio-light.svg?v=shadcn1"></picture></a>
 </p>
 
 <img src="https://raw.githubusercontent.com/raeef1001/raeef1001/main/assets/divider.svg" width="100%" alt="">
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/raeef1001/raeef1001/output/github-contribution-grid-snake-dracula.svg?v=pixel-v3">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/raeef1001/raeef1001/output/github-contribution-grid-snake.svg?v=pixel-v3">
-    <img alt="492 contributions in the last year — pixel snake" src="https://raw.githubusercontent.com/raeef1001/raeef1001/output/github-contribution-grid-snake.svg?v=pixel-v3">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/raeef1001/raeef1001/output/github-contribution-grid-snake-dracula.svg?v=pixel-v4">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/raeef1001/raeef1001/output/github-contribution-grid-snake.svg?v=pixel-v4">
+    <img alt="492 contributions in the last year — pixel snake" src="https://raw.githubusercontent.com/raeef1001/raeef1001/output/github-contribution-grid-snake.svg?v=pixel-v4">
   </picture>
 </p>
 
@@ -40,15 +40,62 @@ Architecting TIKITOW and Astareo Learning with Next.js Server Components; Node.j
 
 ### Skills
 
-**Frontend:** `TypeScript` `Next.js` `React` `Tailwind CSS` `Server Components` `Zustand/Redux` `Performance Optimization`
+**Frontend**
 
-**Backend:** `Node.js` `Spring Boot` `Python` `RESTful APIs` `GraphQL` `gRPC` `Microservices` `WebSockets` `OAuth2/JWT`
+<table>
+<tr>
+<td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="44" height="44" alt="TypeScript"><br><sub><b>TypeScript</b></sub></td>
+<td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" width="44" height="44" alt="Next.js"><br><sub><b>Next.js</b></sub></td>
+<td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="44" height="44" alt="React"><br><sub><b>React</b></sub></td>
+<td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" width="44" height="44" alt="Tailwind CSS"><br><sub><b>Tailwind CSS</b></sub></td>
+<td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redux/redux-original.svg" width="44" height="44" alt="Redux"><br><sub><b>Redux</b></sub></td>
+</tr>
+</table>
 
-**Databases:** `PostgreSQL` `MongoDB` `Prisma ORM` `Redis` `Vector Databases (Pinecone/Milvus)`
+**Backend**
 
-**DevOps:** `Docker` `Kubernetes` `AWS (S3/EC2/Lambda)` `Jenkins` `CI/CD` `Prometheus` `Grafana` `ELK Stack`
+<table>
+<tr>
+<td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" width="44" height="44" alt="Node.js"><br><sub><b>Node.js</b></sub></td>
+<td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" width="44" height="44" alt="Spring Boot"><br><sub><b>Spring Boot</b></sub></td>
+<td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="44" height="44" alt="Python"><br><sub><b>Python</b></sub></td>
+</tr>
+</table>
 
-**AI & ML:** `LLMs` `Multi-agent Pipelines` `YOLO` `Explainable AI` `PyTorch` `Scikit-learn` `Computer Vision` `RAG`
+**Databases**
+
+<table>
+<tr>
+<td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" width="44" height="44" alt="PostgreSQL"><br><sub><b>PostgreSQL</b></sub></td>
+<td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" width="44" height="44" alt="MongoDB"><br><sub><b>MongoDB</b></sub></td>
+<td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redis/redis-original.svg" width="44" height="44" alt="Redis"><br><sub><b>Redis</b></sub></td>
+<td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/prisma/prisma-original.svg" width="44" height="44" alt="Prisma"><br><sub><b>Prisma</b></sub></td>
+</tr>
+</table>
+
+**DevOps**
+
+<table>
+<tr>
+<td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" width="44" height="44" alt="Docker"><br><sub><b>Docker</b></sub></td>
+<td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kubernetes/kubernetes-plain.svg" width="44" height="44" alt="Kubernetes"><br><sub><b>Kubernetes</b></sub></td>
+<td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original.svg" width="44" height="44" alt="AWS"><br><sub><b>AWS</b></sub></td>
+<td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/prometheus/prometheus-original.svg" width="44" height="44" alt="Prometheus"><br><sub><b>Prometheus</b></sub></td>
+<td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/grafana/grafana-original.svg" width="44" height="44" alt="Grafana"><br><sub><b>Grafana</b></sub></td>
+</tr>
+</table>
+
+**AI & ML**
+
+<table>
+<tr>
+<td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg" width="44" height="44" alt="PyTorch"><br><sub><b>PyTorch</b></sub></td>
+<td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/scikitlearn/scikitlearn-original.svg" width="44" height="44" alt="Scikit-learn"><br><sub><b>Scikit-learn</b></sub></td>
+<td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tensorflow/tensorflow-original.svg" width="44" height="44" alt="TensorFlow"><br><sub><b>TensorFlow</b></sub></td>
+<td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/opencv/opencv-original.svg" width="44" height="44" alt="OpenCV"><br><sub><b>OpenCV</b></sub></td>
+<td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" width="44" height="44" alt="Pandas"><br><sub><b>Pandas</b></sub></td>
+</tr>
+</table>
 
 **Core CS:** `Data Structures & Algorithms` `System Design` `Operating Systems` `Network Security`
 

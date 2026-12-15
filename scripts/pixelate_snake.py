@@ -3,7 +3,7 @@
 
 - Square corners everywhere (rx=0 on cells + snake segments)
 - shape-rendering: crispEdges (hard pixel edges)
-- Monochrome snake (black on light, white on dark) + GitHub green dot ramp
+- Snake in the original snk colors (purple #bd93f9 light / pink #ff79c6 dark) + GitHub green dot ramp
 - Drops snk's bottom progress-bar track rects (class "u ...")
 
 Palette is chosen by filename: *dracula* -> dark, otherwise light.
@@ -12,9 +12,9 @@ Usage: python3 scripts/pixelate_snake.py <svg> [<svg> ...]
 import re, sys, pathlib
 
 LIGHT = {"--ce": "#ebedf0", "--c0": "#ebedf0", "--c1": "#9be9a8", "--c2": "#40c463",
-         "--c3": "#30a14e", "--c4": "#216e39", "--cs": "#08090a", "--cb": "#1b1f230a"}
+         "--c3": "#30a14e", "--c4": "#216e39", "--cs": "#bd93f9", "--cb": "#1b1f230a"}
 DARK = {"--ce": "#161b22", "--c0": "#161b22", "--c1": "#0e4429", "--c2": "#006d32",
-        "--c3": "#26a641", "--c4": "#39d353", "--cs": "#e6edf3", "--cb": "#1b1f230a"}
+        "--c3": "#26a641", "--c4": "#39d353", "--cs": "#ff79c6", "--cb": "#1b1f230a"}
 
 def pixelate(text: str, palette: dict) -> str:
     s = text
